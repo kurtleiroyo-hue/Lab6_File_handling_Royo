@@ -1,0 +1,5 @@
+Student: Royo
+Student ID: TUPM-26-1155
+Seed digit: 5
+ID sum: 20
+Verification value: 85
